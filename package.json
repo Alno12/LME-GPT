@@ -1,0 +1,1 @@
+{"name":"lme-gpt","version":"0.2.0","private":true,"scripts":{"build":"node build.cjs","test":"node --check app.js && node --check sw.js && node tests/logic.cjs"},"dependencies":{"pdf-lib":"1.17.1"},"engines":{"node":">=20"}}
